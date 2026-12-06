@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/adarsh-0045/LeetCode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/adarsh-0045/LeetCode/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/adarsh-0045/LeetCode/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/adarsh-0045/LeetCode/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/adarsh-0045/LeetCode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/ay1874004-svg/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/adarsh-0045/LeetCode/tree/master/0217-contains-duplicate) |
@@ -604,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/adarsh-0045/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/adarsh-0045/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/adarsh-0045/LeetCode/tree/master/0200-number-of-islands) |
 | [1260-shift-2d-grid](https://github.com/ay1874004-svg/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/adarsh-0045/LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Monotonic Stack
@@ -627,6 +629,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarsh-0045/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0200-number-of-islands](https://github.com/adarsh-0045/LeetCode/tree/master/0200-number-of-islands) |
 | [1267-count-servers-that-communicate](https://github.com/adarsh-0045/LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
@@ -766,6 +769,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/adarsh-0045/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/adarsh-0045/LeetCode/tree/master/0200-number-of-islands) |
 | [1267-count-servers-that-communicate](https://github.com/adarsh-0045/LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Ternary Search
 |  |
@@ -801,6 +805,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/adarsh-0045/LeetCode/tree/master/0200-number-of-islands) |
 | [1267-count-servers-that-communicate](https://github.com/adarsh-0045/LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Data Stream
 |  |
