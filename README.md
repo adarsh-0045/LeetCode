@@ -625,16 +625,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarsh-0045/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/adarsh-0045/LeetCode/tree/master/0226-invert-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarsh-0045/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0200-number-of-islands](https://github.com/adarsh-0045/LeetCode/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/adarsh-0045/LeetCode/tree/master/0226-invert-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/adarsh-0045/LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarsh-0045/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/adarsh-0045/LeetCode/tree/master/0226-invert-binary-tree) |
 ## Counting
 |  |
 | ------- |
@@ -806,6 +809,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/adarsh-0045/LeetCode/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/adarsh-0045/LeetCode/tree/master/0226-invert-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/adarsh-0045/LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Data Stream
 |  |
