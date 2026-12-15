@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/adarsh-0045/LeetCode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/adarsh-0045/LeetCode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/adarsh-0045/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/adarsh-0045/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/adarsh-0045/LeetCode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/adarsh-0045/LeetCode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/ay1874004-svg/LeetCode/tree/master/0053-maximum-subarray) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/ay1874004-svg/LeetCode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/adarsh-0045/LeetCode/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/adarsh-0045/LeetCode/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/adarsh-0045/LeetCode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/adarsh-0045/LeetCode/tree/master/0062-unique-paths) |
 | [0089-gray-code](https://github.com/adarsh-0045/LeetCode/tree/master/0089-gray-code) |
 | [0171-excel-sheet-column-number](https://github.com/adarsh-0045/LeetCode/tree/master/0171-excel-sheet-column-number) |
@@ -612,6 +614,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/adarsh-0045/LeetCode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/adarsh-0045/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/adarsh-0045/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/adarsh-0045/LeetCode/tree/master/0200-number-of-islands) |
