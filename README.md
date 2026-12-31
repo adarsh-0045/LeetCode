@@ -914,4 +914,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/adarsh-0045/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/adarsh-0045/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
